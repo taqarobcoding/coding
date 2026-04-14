@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقارب برمجة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <div class="line1">تقارب برمجة</div>
+            <div class="line2"> </div>
+        </div>
+        <div class="nav-links">
+            <a href="#" id="homeLink">الرئيسية</a>
+            <a href="#" id="languagesLink">جميع اللغات</a>
+            <a href="#" id="accountsLink">حسابات المدرسة</a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <!-- الصفحة الرئيسية -->
+    <div id="homePage" class="home-page">
+        <h1 style="text-align: center;"> مرحباً بك في تقارب برمجة</h1>
+        <p style="text-align: center; margin-bottom: 2rem;">تعلم البرمجة مجاناً - شروحات عربية + فيديوهات تفاعلية </p>
+        <div class="languages-grid" id="languagesGrid"></div>
+    </div>
+
+    <!-- صفحة تفاصيل اللغة -->
+    <div id="detailsPage" class="details-page">
+        <button class="back-btn" id="backBtn">🔙 العودة إلى الرئيسية</button>
+        <div id="detailsContent"></div>
+    </div>
+
+    <!-- صفحة حسابات المدرسة (جديدة) -->
+    <div id="accountsPage" class="accounts-page">
+        <h1 class="page-title">📌 حسابات ومنصات مدرسة تقارب</h1>
+        <div class="accounts-grid">
+            <div class="account-card">
+                <div class="account-icon">🌐</div>
+                <h3>الموقع الرسمي</h3>
+                <p>المنصة التعليمية الرئيسية للمدرسة</p>
+                <a href="http://taqarob.com/ar/" target="_blank" rel="noopener noreferrer" class="account-link">زيارة الموقع →</a>
+            </div>
+            <div class="account-card">
+                <div class="account-icon">📘</div>
+                <h3>فيسبوك</h3>
+                <p>آخر الأخبار والفعاليات</p>
+                <a href="https://www.facebook.com/share/1Lrj8ioJy2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="account-link">تابعنا على فيسبوك →</a>
+            </div>
+            <div class="account-card">
+                <div class="account-icon">📷</div>
+                <h3>إنستغرام</h3>
+                <p>صور وفيديوهات من حياة المدرسة</p>
+                <a href="https://www.instagram.com/taqarob.school?igsh=bGs1b3FsbTI1ank=" target="_blank" rel="noopener noreferrer" class="account-link">تابعنا على إنستغرام →</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>Ayham 2026 حقوق </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
